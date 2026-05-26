@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(curl -s -o /tmp/talentstage_root.html -w \"HTTP %{http_code} - %{size_download} bytes - %{time_total}s\\\\n\" http://localhost:3000/)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /tmp/login.html -w \"HTTP %{http_code} - %{size_download} bytes\\\\n\" http://localhost:3000/login)",
+      "Bash(curl -s -o /tmp/signup.html -w \"HTTP %{http_code} - %{size_download} bytes\\\\n\" http://localhost:3000/signup)",
+      "Bash(curl -s -o /tmp/proj.html -w \"HTTP %{http_code} - %{size_download} bytes\\\\n\" http://localhost:3000/projects)",
+      "Bash(curl -s -o /tmp/dash.html -w \"HTTP %{http_code} - %{size_download} bytes\\\\n\" -L http://localhost:3000/dashboard)",
+      "Bash(curl -s -w \"\\\\nHTTP %{http_code}\\\\n\" http://localhost:3000/api/projects)",
+      "Bash(curl -s -o /dev/null -w \"Landing: HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"Login:   HTTP %{http_code}\\\\n\" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"Signup:  HTTP %{http_code}\\\\n\" http://localhost:3000/signup)",
+      "Bash(curl -s -o /dev/null -w \"Board:   HTTP %{http_code}\\\\n\" http://localhost:3000/projects)",
+      "Bash(cmd.exe /c start http://localhost:3000)",
+      "Bash(powershell.exe -Command \"Start-Process 'http://localhost:3000'\")",
+      "Bash(npx supabase *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
